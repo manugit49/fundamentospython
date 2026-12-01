@@ -1,22 +1,25 @@
-from libreria25validaciones import validarEmail, getLetraDni, comprobarDni
+import libreria25validaciones as validar
+#from libreria25validaciones import validarEmail, getLetraDni, comprobarDni
 
 #Programa que pide a un usuario un email y el dni para validar
+print("Programa validaciones")
 email = input("Introduzca su email: ")
-resultado = validarEmail(email)
+resultado = validar.validarEmail(email)
 if(resultado):
     print("El email es válido")
 else:
     print("El email no es válido")
+print("Fin del programa")
 
 #envio de numero de dni y devolverá la letra
-numeros_dni = input("Introduce un dni: ")
-letra = getLetraDni(numeros_dni)
+numeros_dni = int(input("Introduce un dni: "))
+letra = validar.getLetraDni(numeros_dni)
 print(f"La letra del numero de dni {numeros_dni} es: {letra}")
 
 #validación del dni completo
 
 dni = input("Introduce un dni: ")
-validez = comprobarDni(dni)
+validez = validar.comprobarDni(dni)
 if(validez):
     print("El dni es válido")
 else:
