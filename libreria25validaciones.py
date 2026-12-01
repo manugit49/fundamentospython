@@ -40,7 +40,6 @@ def getLetraDni(numero):
         return letra_calculada
 
 def comprobarDni(dni):
-    print(len(dni))
     if len(dni) != 9:
         print("el numero debe tener 9 caracteres")
     elif dni[0:8].isdigit() and dni[8:9].isalpha():
@@ -50,12 +49,12 @@ def comprobarDni(dni):
         letra_calculada = letras[resto]
 
         if letra_calculada == letra_dni:
-            print(f"Letra del dni: {letra_dni}, resto: {resto}...")
+            print(f"Letra del dni: {letra_dni}, valor: {resto}...")
             print(f"La {letra_dni} corresponde al valor {letras.find(letra_dni)}")
             return True
         else:
-            print(f"Letra del dni {letra_dni}, resto: {resto}...")
-            print(f"La {letra_dni} corresponde al valor {letras.find(letra_dni)}")
+            print(f"Letra del dni {letra_dni}, valor: {resto}...")
+            print(f"La {letra_dni} no corresponde al valor {letras.find(letra_dni)}")
             return False
 
 

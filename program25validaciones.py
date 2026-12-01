@@ -9,14 +9,13 @@ else:
     print("El email no es válido")
 
 #envio de numero de dni y devolverá la letra
-dni = input("Introduce un dni: ")
-numeros_dni = dni[0:8]
+numeros_dni = input("Introduce un dni: ")
 letra = getLetraDni(numeros_dni)
 print(f"La letra del numero de dni {numeros_dni} es: {letra}")
 
 #validación del dni completo
 
-dni = numeros_dni + letra
+dni = input("Introduce un dni: ")
 validez = comprobarDni(dni)
 if(validez):
     print("El dni es válido")
