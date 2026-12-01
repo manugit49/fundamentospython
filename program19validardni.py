@@ -3,7 +3,7 @@ dni = input("Introduce un dni: ")
 letras = "TRWAGMYFPDXBNJZSQVHLCKE"
 if len(dni) != 9:
     print("el numero debe tener 9 caracteres")
-elif dni[0:8].isdigit() and dni[8:9].isalpha:
+elif dni[0:8].isdigit() and dni[8:9].isalpha():
     numeros_dni = int(dni[0:8])
     letra_dni = dni[8:9]  
     resto = numeros_dni % 23
