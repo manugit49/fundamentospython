@@ -1,4 +1,3 @@
-
 from models.mes import Mes
 print("Programa que muestra información de meses del año pedidos al usuario")
 tupla_meses = ("ENERO", "FBERERO", "MARZO", "ABRIL")
