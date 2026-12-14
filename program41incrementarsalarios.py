@@ -7,7 +7,8 @@ cursor = connection.cursor()
 oficio = input("Introduzca el oficio: ")
 incremento = int(input("Introduzca el incremento: "))
 
-sql = "update emp set salario = salario + :incremento where oficio = :oficio"
+#como buena praxis, comprobar mayusculas porque oracle es case sensitive
+sql = "update emp set salario = salario + :incremento where upper(oficio) = upper(:oficio)"
 
 cursor.execute(sql, (incremento, oficio,))
 
